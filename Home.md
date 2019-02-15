@@ -1,0 +1,1 @@
+For creating final submission, you should put data in the data folder and after that run main.ipynb
